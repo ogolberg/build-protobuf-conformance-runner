@@ -1,3 +1,3 @@
-# Build conformance-test-runner in Github Actions
+# Build conformance-test-runner binaries
 
-Builds Protobuf's conformance-test-runner for Linux and MacOS x86_64.
+Builds Protobuf's conformance-test-runner for Linux x86_64 and MacOS ARM/x86_64.
